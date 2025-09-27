@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Sonam Phuntsho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<nav>
+    <div class="logo">
+        <img src="national flag of bhutan.jpg" alt="Logo">
+        <span class="site-title">Portfolio</span>
+    </div>
+
+    <div class="menu-box">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="hamburger">
+        <span></span><span></span><span></span>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+    <div class="projects-container">
+        <h1>My Projects</h1>
+
+        <!-- Project 1 -->
+        <div class="project">
+            <img src="adobe.jpg" alt="Adobe Photoshop Design">
+            <div>
+                <h2>Adobe Photoshop Design</h2>
+                <p>Created high-quality, polished visuals through the effective use of Adobe Photoshops creative toolkit. As a leading software developed by Adobe, Photoshop stands as the global standard for digital artistry, offering unmatched capabilities in photo manipulation, graphic design, and visual storytelling. It empowers users to blend technical precision with creative expression, producing professional-grade designs and transformative digital imagery.</p>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project">
+            <img src="red cross.jpg" alt="Red-Cross Society">
+            <div>
+                <h2>Red-Cross Society</h2>
+                <p>The Red Cross Society is a global humanitarian movement dedicated to saving lives, reducing suffering, and restoring dignity in the face of adversity. Recognized by its emblem, a red cross set against a white background, it plays a vital role in delivering emergency aid, disaster relief, and life-saving education. Established with the mission to safeguard humanity, the organization works tirelessly during wars, natural disasters, and crises to protect vulnerable communities and uphold the values of compassion, care, and human dignity.</p>
+
+            </div>
+        </div>
+
+        <!-- Project 3 (Video Project) -->
+        <div class="project">
+            <video autoplay muted loop controls>
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div>
+                <h2> Diwali Dance</h2>
+                </p> Diwali celebrations are a vibrant expression of joy, unity, and cultural heritage. It brings communities together in rhythmic harmony, illuminating the festive spirit much like the lamps that light the occasion. From traditional folk dances to contemporary performances, each movement reflects gratitude, devotion, and the triumph of light over darkness. Beyond entertainment, these dances embody togetherness, strengthen social bonds, and celebrate the richness of Indian traditions, making Diwali not just a festival of lights but also a festival of life and shared happiness.</p>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    &copy; Sonam Phuntsho | All Rights Reserved.
+</footer>
+
+<!-- SCROLL ANIMATION SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const projects = document.querySelectorAll(".project");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target); // animate once
+            }
+        });
+    }, { threshold: 0.2 });
+
+    projects.forEach(project => {
+        observer.observe(project);
+    });
+});
+</script>
+
+</body>
+</html>

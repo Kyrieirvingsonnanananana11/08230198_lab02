@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education - Sonam Phuntsho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<nav>
+    <div class="logo">
+        <img src="national flag of bhutan.jpg" alt="Logo">
+        <span class="site-title">Portfolio</span> 
+    </div>
+
+    <div class="menu-box">
+        <ul>
+             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html"class="active">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="hamburger">
+        <span></span><span></span><span></span>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+    <h1 style="text-align:center; margin-top:30px; color:#2c4e87;">My Education</h1>
+
+    <!-- Shaba Higher Secondary School -->
+    <div class="education-section">
+        <div class="education-img">
+            <img src="Shaba hss.webp" alt="Shaba Higher Secondary School">
+        </div>
+        <div class="education-text">
+            <h2>Shaba Higher Secondary School (2021–2022)</h2>
+            <p>
+                Shaped my mindset, resilience, and skills — preparing me for higher studies. High school was a time of discovery, growth, and a whirlwind of emotions. Friendships formed the heart of high school life.
+            </p>
+        </div>
+    </div>
+
+    <!-- Samtse College of Education -->
+    <div class="education-section">
+        <div class="education-img">
+            <img src="sce.png" alt="Samtse College of Education">
+        </div>
+        <div class="education-text">
+            <h2>Samtse College of Education (2023–Present)</h2>
+            <p>
+                Samtse College of Education (SCE) is a prominent institution in Bhutan dedicated to teacher education. Established in 1968 by the Third King of Bhutan, His Majesty Jigme Dorji Wangchuck, the college began as a Teacher Training Institute with just 41 students and a few educators. I am currently pursuing B.Ed IT in III year, preparing to guide future students in life and technology world.
+            </p>
+        </div>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    &copy; Sonam Phuntsho | All Rights Reserved.
+</footer>
+
+<script>
+// Reveal animation when scrolling
+const sections = document.querySelectorAll('.education-section');
+
+function revealOnScroll() {
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if (sectionTop < windowHeight - 100) {
+            section.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+window.addEventListener('load', revealOnScroll);
+</script>
+
+</body>
+</html>
